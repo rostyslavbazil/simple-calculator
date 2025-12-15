@@ -13,7 +13,7 @@ def div(a, b):
     return a / b
 
 
-print("Simple Calculator")
+print("Simple Calculator TEST")
 print("1 - Add")
 print("2 - Subtract")
 print("3 - Multiply")
